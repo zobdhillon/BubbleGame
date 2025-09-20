@@ -1,0 +1,83 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gilroy', Consolas, 'Courier New', monospace
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+#main {
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(150, 184, 150);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#panel {
+    overflow: hidden;
+    width: 80%;
+    height: 80%;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+#panel-top {
+    width: 100%;
+    height: 100px;
+    background-color: rgb(72, 104, 72);
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: #fff;
+}
+
+.elem {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.box {
+    padding: 5px 10px;
+    color: rgb(18, 119, 57);
+    font-weight: 600;
+    font-size: 25px;
+    background-color: #fff;
+    border-radius: 5px;
+}
+
+#panel-bottom {
+    padding: 20px;
+    width: 100%;
+    height: calc(100% - 100px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.bubble {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(72, 104, 72);
+    border-radius: 50%;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bubble:hover {
+    background-color: rgb(33, 55, 41);
+    cursor: pointer;
+}
